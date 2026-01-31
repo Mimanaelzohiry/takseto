@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Takseto</title>
+    <link rel="stylesheet" href="task.css">
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" 
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous"
+        referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <div class="main">
+        <h1 class="title">TO DO list</h1>
+        <div class="container">
+            <div class="date-wrapper">
+                <label for="dateInput" class="calender">
+                </label>
+                <input type="date" id="dateInput">
+                <span id="selecteDate"></span>
+            </div>
+            <div class="add-task">
+                <input type="text" placeholder="Add Task" name="" id="task">
+                <button id="add">+</button>
+            </div>
+           <div class="tasks"> <ul id="list"></ul></div>
+        </div>
+    </div>
+
+    </div>
+
+    <script src="task.js"></script>
+</body>
+
+</html>
