@@ -6,29 +6,34 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Takseto</title>
     <link rel="stylesheet" href="task.css">
-    <link rel="stylesheet"
-        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" 
-        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous"
-        referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
 </head>
 
 <body>
-    <div class="main">
-        <h1 class="title">TO DO list</h1>
-        <div class="container">
-            <div class="date-wrapper">
-                <label for="dateInput" class="calender">
-                </label>
-                <input type="date" id="dateInput">
-                <span id="selecteDate"></span>
-            </div>
-            <div class="add-task">
-                <input type="text" placeholder="Add Task" name="" id="task">
-                <button id="add">+</button>
-            </div>
-           <div class="tasks"> <ul id="list"></ul></div>
+    <div class="contaner col-6 mx-auto mt-5 ">
+        <div class="mb-3">
+            <h1 class="text-success ">Enter product/s name </h1>
+            <br>
+            <input type="text" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp">
+            <div id="emailHelp" class="form-text">You can also add more than one using , to separate them</div>
         </div>
-    </div>
+        <button type="button" class="btn btn-success mb-3 add ">ADD</button>
+        <div class="search">
+            <input class="form-control mt-5" list="datalistOptions" id="exampleDataList"
+                placeholder="Type to search...">
+            <button type="button" class="btn btn-success mt-5 ms-2 sort"><i class="fa-solid fa-arrow-down-a-z"></i></button>
+            <datalist id="datalistOptions">
+            </datalist>
+        </div>
+        <ul class="list"></ul>
+        <button type="button" class="btn btn-success mt-5 ms-2 clear">Clear
+             <i class="fa-solid fa-trash trash"></i>
+            </button>
+
 
     </div>
 
